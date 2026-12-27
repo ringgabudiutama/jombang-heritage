@@ -2,7 +2,7 @@
 
 ![Jombang Heritage](docs/gambar/sampul.jpg)
 
-Website berbahasa Inggris yang mengenalkan budaya Kabupaten Jombang ke pengunjung dari luar negeri.
+Website berbahasa Inggris yang mengenalkan budaya Jombang ke pengunjung dari luar negeri, dari cerita sampai rute perjalanannya.
 
 **[Buka websitenya](https://jombangheritage.netlify.app)**
 
@@ -12,17 +12,22 @@ Website berbahasa Inggris yang mengenalkan budaya Kabupaten Jombang ke pengunjun
 | **Teknologi** | HTML, CSS, JavaScript |
 | **Tahun** | 2026 |
 
-## Isinya
+## Yang bisa dilakukan
 
-- Tradisi dan kesenian
-- Batik dan busana
-- Bangunan bersejarah
-- Musik, bisa diputar langsung di halamannya
-- Kuliner khas
+- Membaca 15 cerita dalam enam topik: budaya, batik, busana, bangunan, musik, dan kuliner.
+- Mencari cerita dengan kata kunci atau menyaringnya per topik.
+- Menyimpan tempat ke **My trip**, lalu membukanya sebagai satu rute di Google Maps.
+- Memutar gamelan sambil membaca.
+
+Sebagian besar cerita dilengkapi sumbernya, seperti jurnal kampus dan berita, supaya pembaca bisa mengeceknya sendiri.
 
 ## Membuka di laptop
 
 Unduh repo ini, lalu buka `index.html` di browser. Tidak perlu memasang apa pun.
+
+## Menambah cerita
+
+Semua cerita ada di satu file, `js/stories.js`. Tambahkan satu cerita di sana, dan halamannya langsung ikut muncul di daftar, pencarian, dan My trip.
 
 ## Pembuat
 
